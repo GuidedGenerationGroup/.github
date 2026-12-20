@@ -6,6 +6,9 @@ We are **not a formal research group**, just a friendly space where PhD students
 - 📚 **Weekly Paper Discussions** (Invite-Only) — ~100+ members  
   * [Previous Reading Sessions](https://github.com/GuidedGenerationGroup/crisp-dl-read)
 - 🔬 **Occasional Collaborations** born from our discussions  
+  * [World Editing: Intervening on Executable Worlds at Increasing Depth.](https://vinesmsuic.github.io/IGMWorld/)
+    * Max Ku, Nok-Kan Law, Yu-Chien Tang, Shih-Ying Yeh, Ping Nie, Andy Zheng, Tat Hei Lai, Fei-Yueh Chen, Nikko Yu, Wei-Chieh Sun, Suzy Huang, Chiao-Wei Hsu, Chih-Chuan Huang, Chak-Wing Mak, Ho Yin Sam Ng, Edisy Kin Wai Chan, Min-Hung Chen, Ho Kei Cheng
+    * ICLR 2027, collaboration with [Comfy Org](https://github.com/comfy-org)
   * [ImagenWorld: Stress-Testing Image Generation Models with Explainable Human Evaluation on Open-ended Real-World Tasks.](https://tiger-ai-lab.github.io/ImagenWorld/)
     * Samin Mahdizadeh Sani*, Max Ku*, Nima Jamali, Matina Mahdizadeh Sani, Paria Khoshtab, Wei-Chieh Sun, Parnian Fazel, Zhi Rui Tam, Thomas Chong, Edisy Kin Wai Chan, Donald Wai Tong Tsang, Chiao-Wei Hsu, Ting Wai Lam, Ho Yin Sam Ng, Chiafeng Chu, Chak-Wing Mak, Keming Wu, Hiu Tung Wong, Yik Chun Ho, Chi Ruan, Zhuofeng Li, I-Sheng Fang, Shih-Ying Yeh, Ho Kei Cheng, Ping Nie, Wenhu Chen
     * ICLR 2026, collaboration with [Comfy Org](https://github.com/comfy-org)
